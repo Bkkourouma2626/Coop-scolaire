@@ -1,0 +1,509 @@
+body {
+    background-color: var(--couleur-creme);
+    font-size: 18px;
+    font-family: 'Georgia', serif;
+    color: var(--couleur-marine);
+}
+
+/* PAGE FORMULAIRE DE COMMANDE */
+.page_formulaire {
+    width: 100%;
+    min-height: 100vh;
+    padding-bottom: 30px;
+}
+
+.page_formulaire_ {
+    width: 100%;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* FORMULAIRE PRINCIPAL */
+#formulaire {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    padding: 0 15px;
+}
+
+#formulaire input,
+#formulaire select {
+    padding: 8px;
+    width: 600px;
+    max-width: 100%;
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#formulaire label {
+    display: block;
+    margin-bottom: 6px;
+    width: 600px;
+    max-width: 100%;
+}
+
+/* TITRE DU FORMULAIRE */
+.titre_form {
+    background-color: var(--couleur-teal);
+    border-radius: 10px;
+    border: 1px solid var(--couleur-teal-fonce);
+    padding: 6px 15px;
+    box-shadow: 0 4px 12px rgba(38, 70, 83, 0.25);
+    margin-bottom: 15px;
+    margin-top: 10px;
+    text-align: center;
+    max-width: 100%;
+}
+
+.titre_form h1 {
+    color: white;
+    font-size: clamp(18px, 4vw, 28px);
+    word-break: break-word;
+}
+
+/*BOUTON DE DECONNEXION DANS LE HEADER */
+.deconnexion {
+    margin-top: 0;
+}
+
+.deconnexion button {
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    border-radius: 5px;
+    padding: 6px 10px;
+    font-size: 14px;
+    font-weight: 550;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.2s;
+}
+
+.deconnexion button:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* BOUTON DECONNEXION PAGE CONFIRMATION */
+.deconnexion_ button {
+    border: none;
+    width: 250px;
+    max-width: 90%;
+    background-color: var(--couleur-corail);
+    color: white;
+    font-weight: 600;
+    border-radius: 5px;
+    padding: 15px;
+    font-size: 15px;
+    font-weight: 550;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.deconnexion_ button:hover {
+    background-color: var(--couleur-corail-fonce);
+}
+
+/* BOUTON VALIDER COMMANDE */
+#btn_form {
+    border: none;
+    width: 250px;
+    max-width: 100%;
+    background-color: var(--couleur-corail);
+    color: white;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 18px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#btn_form:hover {
+    background-color: var(--couleur-corail-fonce);
+}
+
+/* SEPARATEUR DANS LE HEADER DU FORMULAIRE */
+.separateur_formulaire {
+    height: 2.5px;
+    width: 300px;
+    max-width: 100%;
+    background: linear-gradient(to right, transparent, var(--couleur-ambre), transparent);
+    margin: 10px auto;
+}
+
+/* PAGE DE CONFIRMATION */
+.confirmation {
+    width: 90%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: var(--couleur-creme);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(38, 70, 83, 0.2);
+}
+
+.confirmation_ {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* TITRES ET SEPARATEURS DE LA CONFIRMATION */
+.titreH2 {
+    font-family: cursive;
+    color: var(--couleur-teal-fonce);
+    font-size: clamp(20px, 5vw, 28px);
+    text-align: center;
+}
+
+.separateur_1 {
+    height: 2.5px;
+    width: 250px;
+    max-width: 90%;
+    background: linear-gradient(to right, transparent, var(--couleur-ambre), transparent);
+    margin: 10px auto 3px auto;
+}
+
+.separateur_2 {
+    height: 2.5px;
+    width: 150px;
+    max-width: 80%;
+    background: linear-gradient(to right, transparent, var(--couleur-teal), transparent);
+    margin: 10px auto 3px auto;
+}
+
+hr {
+    padding: 0;
+    border: none;
+    border-top: 1px solid #ddd;
+    width: 100%;
+}
+
+/* MESSAGES D'ERREUR DE VALIDATION */
+.erreur {
+    color: red;
+    font-size: 12px;
+    display: block;
+    width: 600px;
+    max-width: 100%;
+}
+
+/* SECTION PRODUITS DANS FORMULAIRE.HTML */
+
+#section_produits,
+#section_commandes{
+    width: 600px;      
+    max-width: 100%;
+    margin: 15px auto;   
+}
+#section_produits h2 {
+    font-size: clamp(16px, 3vw, 22px);
+    margin-bottom: 8px;
+}
+
+#liste_produits {
+    width: 100%;
+    font-size: 15px;
+    font-family: 'Times New Roman', Times, serif;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 6px;
+}
+
+#liste_produits option {
+    padding: 6px 4px;
+}
+
+/* PAGE ADMIN */
+.page_admin {
+    width: 100%;
+    min-height: 100vh;
+    padding-bottom: 40px;
+}
+
+.page_admin_ {
+    width: 90%;
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto 0 auto;
+}
+
+#section_produits h2,
+#section_commandes h2 {
+    font-size: clamp(18px, 3vw, 24px);
+    margin-bottom: 10px;
+}
+
+/* FORMULAIRE D AJOUT DE PRODUIT DANS ADMIN */
+#formAjout {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 15px;
+    width: 100%;
+    max-width: 500px;
+}
+
+#formAjout input {
+    padding: 8px;
+    font-size: 15px;
+    font-family: 'Times New Roman', Times, serif;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+}
+
+/* LISTE DEROULANTE DES PRODUITS DANS ADMIN */
+#liste_produits,
+#liste_commandes
+{
+    width: 100%;
+    max-width: 700px;
+    font-size: 15px;
+    font-family: 'Times New Roman', Times, serif;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 6px;
+}
+
+#liste_produits option,
+#liste_commandes option {
+    padding: 6px 4px;
+}
+
+/* BOUTONS ADMIN (SUPPRIMER ET AJOUTER) */
+#btnAjouter {
+    width: auto;
+    min-width: 150px;
+    max-width: 100%;
+    border: none;
+    background-color: var(--couleur-corail);
+    color: white;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 8px 15px;
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#btnSupprimer {
+    width: auto;
+    min-width: 150px;
+    max-width: 100%;
+    border: 1px solid var(--couleur-corail);
+    background-color: transparent;
+    color: var(--couleur-corail-fonce);
+    border-radius: 10px;
+    padding: 8px 15px;
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+#btnAjouter:hover {
+    background-color: var(--couleur-corail-fonce);
+}
+
+#btnSupprimer:hover {
+    background-color: var(--couleur-corail);
+    color: white;
+}
+
+/* DETAIL D'UNE COMMANDE DANS ADMIN */
+#detail_commande {
+    width: 100%;
+    max-width: 500px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin-top: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#detail_commande h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: var(--couleur-teal-fonce);
+    font-family: cursive;
+}
+
+#detail_commande p {
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+/*LISTE DES COMMANDES */
+/* #liste_commandes {
+    width: 100%;
+    max-width: 700px;          
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    overflow-y: auto;        
+} */
+
+#liste_commandes li {
+    padding: 10px 15px;
+    border-bottom: 1px solid #ddd;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#liste_commandes li:last-child {
+    border-bottom: none;
+}
+
+#liste_commandes li:hover {
+    background-color: rgba(42, 157, 143, 0.15);
+}
+
+/* RESPONSIVE - TABLETTE  */
+@media (max-width: 768px) {
+    body {
+        font-size: 16px;
+    }
+
+    #formulaire input,
+    #formulaire select {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    #formulaire label {
+        width: 100%;
+    }
+
+    .erreur {
+        width: 100%;
+    }
+
+    .confirmation {
+        width: 92%;
+        padding: 20px 15px;
+    }
+
+    #section_produits,
+    #section_commandes {
+        width: 95%;
+    }
+
+    #btn_form {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    #tableau_commandes {
+        font-size: 13px;
+    }
+
+    #tableau_commandes th,
+    #tableau_commandes td {
+        padding: 6px 8px;
+    }
+}
+
+/* RESPONSIVE - MOBILE (max 480px) */
+@media (max-width: 480px) {
+    body {
+        font-size: 15px;
+    }
+
+    #formulaire {
+        margin-top: 10px;
+        padding: 0 10px;
+    }
+
+    #formulaire input,
+    #formulaire select {
+        font-size: 14px;
+        padding: 7px;
+    }
+
+    .titre_form {
+        padding: 5px 10px;
+    }
+
+    #btn_form {
+        font-size: 16px;
+        padding: 12px;
+        width: 100%;
+    }
+
+    .confirmation {
+        width: 96%;
+        padding: 15px 12px;
+        top: 50%;
+    }
+
+    .titreH2 {
+        font-size: 20px;
+    }
+
+    #section_produits,
+    #section_commandes {
+        width: 98%;
+        margin: 10px auto;
+    }
+
+    #formAjout {
+        max-width: 100%;
+    }
+
+    #btnSupprimer,
+    #btnAjouter {
+        width: 100%;
+    }
+
+    #detail_commande {
+        padding: 12px 15px;
+    }
+
+    #detail_commande p {
+        font-size: 14px;
+    }
+
+    #tableau_commandes {
+        font-size: 12px;
+    }
+
+    #tableau_commandes th,
+    #tableau_commandes td {
+        padding: 5px 6px;
+    }
+
+    .deconnexion button {
+        font-size: 12px;
+        padding: 5px 8px;
+    }
+
+    #liste_commandes li {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Connexion Administrateur</title>
+</head>
+<body>
+    <header>
+        <div class="menu">
+            <div>
+                <img src="../images/logo.png" alt="logo du site" width="60">
+            </div>
+            <div class="titre_f">
+                <p>Coop Scolaire</p>
+                <p class="separateur_">Administration</p>
+            </div>
+        </div>
+   </header>
+   <main class="page">
+        <h1>Espace Administrateur</h1>
+        <div class="separateur"></div>
+        <h2>Veuillez entrer le mot de passe</h2>
+        <div class="accueil">
+            <form id="admin_login_form" method="post">
+                <label for="mot_de_passe">Mot de passe</label>
+                <input id="mot_de_passe" name="mot_de_passe" type="password" placeholder="Mot de passe admin">
+                <small id="error_mdp" style="color:red"></small>
+                <hr>
+                <button id="btn" type="submit">Se connecter</button>
+                <a href="../index.html" id="btn_admin">Retour à l'accueil</a>
+            </form>
+        </div>
+   </main>
+   <script src="../js/admin_login.js"></script>
+   <footer class="pied">
+        <p class="titre">Site réalisé par Bakary Kourouma — 2026</p>
+   </footer>
+</body>
+</html>

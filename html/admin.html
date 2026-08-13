@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/formulaire.css">
+    <title>Administrateur</title>
+</head>
+<body>
+    <header>
+        <div class="menu">
+            <div>
+                <img src="../images/logo.png" alt="logo du site" width="60"> 
+            </div>
+            <div class="titre_f">
+                <p>Coop Scolaire </p>
+                <p class="separateur_">En ligne</p>
+            </div> 
+            <div class="deconnexion">
+                <button id="logout">Deconnexion</button>
+            </div>
+        </div>
+   </header>
+
+   <main class="page_admin">
+        <div class="page_admin_">
+            <!-- SECTION PRODUITS -->
+            <div id="section_produits">
+                <div class="produits_">
+                    <h2>Nos produits disponibles</h2>
+                    <select id="liste_produits" size="5"></select>
+                    <button id="btnSupprimer">Supprimer</button>
+                </div>
+                
+
+                <form id="formAjout">
+                    <div>
+                        <h2>Ajouter un produit</h2>
+                    </div>
+                    <div class="input_">
+                        <label for="nbrArticle">Entrer le nom du produit</label>
+                        <input id="nomProduit" placeholder="Nom du produit">
+                        <span class="erreur" id="erreur_produit"></span>
+                    </div>
+                    <div class="input_">
+                        <label for="nbrArticle">Entrer le prix du produit</label>
+                        <input type ="number" id="prixProduit" placeholder="Prix">
+                        <span class="erreur" id="erreur_prix"></span>
+                    </div>
+                    <button id="btnAjouter">Ajouter produit</button>
+                </form>
+            </div>
+            <!-- Affichage des commandes -->
+            <div id="section_commandes">
+                <h2>Liste des commandes</h2>
+                
+                <!-- Liste deroulante select  -->
+                <select id="liste_commandes" size ="5"></select>
+                
+                <!-- Détails de la commande cachés au départ -->
+                <div id="detail_commande" style="display:none;">
+                    <h3>Détails de la commande</h3>
+                    <p>Numéro de la commande : <span id="d_id"></span></p>
+                    <p>Prénom : <span id="d_prenom"></span></p>
+                    <p>Email : <span id="d_email"></span></p>
+                    <p>Niveau : <span id="d_niveau"></span></p>
+                    <p>Nb articles : <span id="d_articles"></span></p>
+                    <p>Prix moyen : <span id="d_prix"></span></p>
+                    <p>Sac : <span id="d_sac"></span></p>
+                    <p>Calculatrice : <span id="d_calc"></span></p>
+                    <p>Total : <span id="d_total"></span></p>
+                    <p>Date : <span id="d_date"></span></p>
+                </div>
+            </div>
+        </div>
+   </main>
+   <script src="../js/admin.js"></script>
+
+   <footer class="pied">
+        <p class="titre">Site réalisé par Bakary Kourouma — 2026</p>
+   </footer>
+    
+</body>
+    
+</html>

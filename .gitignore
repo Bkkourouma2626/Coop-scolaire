@@ -1,0 +1,21 @@
+# Environnements Python
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Archives / exports temporaires
+*.zip
+__MACOSX/
+
+# Variables d'environnement locales (si tu en ajoutes un jour)
+.env

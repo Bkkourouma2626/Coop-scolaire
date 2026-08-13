@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Login</title>
+</head>
+<body>
+    <header>
+        <div class="menu">
+            <div>
+                <img src="images/logo.png" alt="logo du site" width="60"> 
+            </div>
+            <div class="titre_f">
+                <p>Coop Scolaire </p>
+                <p class="separateur_">En ligne</p>
+            </div> 
+            <div>
+                <p>
+                    Travail pratique 2 – INF3191<br>
+                    Réalisé par : <strong>Bakary Kourouma</strong>
+                </p>
+            </div>
+        </div>
+   </header> 
+   <main class="page">
+        <h1>Bienvenu à la coop scolaire </h1>
+        <div class="separateur"></div>
+        <h2>Veuillez vous identifier</h2>
+        <div class="accueil">
+            <p>Travail réalisé par : <strong>Bakary Kourouma</strong> </p>
+            <hr>
+            <form id="login_form" method="post">
+                <label for="prenom">Prénom</label> 
+                <input id="prenom" name="prenom" type="text" placeholder="Entrez votre prénom">
+                <small id="error_prenom" style="color:red"></small>
+                <hr>
+                <label for="email">Courriel</label> 
+                <input id="email" name="email" type="email" placeholder="exemple@gmail.com">
+                <small id="error_email" style="color:red"></small>
+                <hr>
+                <button id="btn" type="submit" >Acceder à la boutique</button>
+                <a href="html/admin_login.html" id="btn_admin">Aller à la page Administrateur</a>
+            </form>
+        </div>
+   </main>
+   <script src="js/script.js"></script>
+   <footer class="pied">
+        <p class="titre">Site réalisé par Bakary Kourouma — 2026</p>
+   </footer>
+</body>
+</html>
